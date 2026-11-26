@@ -31,13 +31,13 @@ The application is built with **Python** and **Tkinter**, using **JSON** for dat
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Sajad-Rastegar/CineMatch.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd YOUR_PROJECT_FOLDER
+   cd CineMatch
    ```
 
 3. Run the application:
