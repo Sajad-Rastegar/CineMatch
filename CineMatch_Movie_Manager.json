@@ -1,0 +1,64 @@
+
+[
+    {
+        "Movie": "The Shawshank Redemption",
+        "Rating": 9.3
+    },
+    {
+        "Movie": "The Godfather",
+        "Rating": 9.2
+    },
+    {
+        "Movie": "The Dark Knight",
+        "Rating": 9.1
+    },
+    {
+        "Movie": "The Lord of the Rings: The Return of the King",
+        "Rating": 9.0
+    },
+    {
+        "Movie": "Schindler's List",
+        "Rating": 9.0
+    },
+    {
+        "Movie": "The Godfather Part II",
+        "Rating": 9.0
+    },
+    {
+        "Movie": "12 Angry Men",
+        "Rating": 9.0
+    },
+    {
+        "Movie": "The Lord of the Rings: The Fellowship of the Ring",
+        "Rating": 8.9
+    },
+    {
+        "Movie": "Inception",
+        "Rating": 8.8
+    },
+    {
+        "Movie": "Fight Club",
+        "Rating": 8.8
+    },
+    {
+        "Movie": "Forrest Gump",
+        "Rating": 8.8
+    },
+    {
+        "Movie": "Pulp Fiction",
+        "Rating": 8.8
+    },
+    {
+        "Movie": "The Lord of the Rings: The Two Towers",
+        "Rating": 8.8
+    },
+    {
+        "Movie": "Interstellar",
+        "Rating": 8.7
+    },
+    {
+        "Movie": "The Matrix",
+        "Rating": 8.7
+    }
+]
+
