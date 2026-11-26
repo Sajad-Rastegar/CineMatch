@@ -66,4 +66,5 @@ CineMatch/
 
 **Sajad Rastegar**
 
-GitHub: [Sajad-Rastegar](https://github.com/Sajad-Rastegar)
+- GitHub: [Sajad-Rastegar](https://github.com/Sajad-Rastegar)
+- LinkedIn: [Sajad Rastegar](https://www.linkedin.com/in/sajad-rastegar-29953b38a/)
